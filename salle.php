@@ -5,18 +5,20 @@ $admin = isset($_GET['admin']) ? true : false;
 $pwd = isset($_GET['password']) ? htmlspecialchars($_GET['password']) : '';
 
 if (!$id) {
-    header("Location: index.html");
-    exit;
+  header("Location: index.html");
+  exit;
 }
 ?>
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Salle <?= $id ?> - Planning Poker</title>
   <link rel="stylesheet" href="style.css" />
 </head>
+
 <body onload="initRoom('<?= $id ?>','<?= $user ?>', <?= $admin ? 'true' : 'false' ?>, '<?= $pwd ?>')">
   <header class="topbar">
     <h1>Salle : <span id="roomId"><?= $id ?></span></h1>
@@ -31,8 +33,12 @@ if (!$id) {
         <button onclick="setStory()">Valider</button>
       <?php endif; ?>
       <p id="currentStory" class="storyText">Aucune story définie.</p>
-    </section>
+      <div id="qrcodeBox" style="text-align:center; margin-top:20px;">
+        <h3>QR Code pour rejoindre la salle</h3>
+        <img id="qrcode" src="" alt="QR Code de la salle" style="width:200px; height:200px;">
+      </div>
 
+    </section>
     <section class="card">
       <h2>Cartes</h2>
       <div id="cards" class="cards"></div>
@@ -52,9 +58,11 @@ if (!$id) {
           <button onclick="resetVotes()">Nouveau vote</button>
         </div>
       <?php endif; ?>
+
     </section>
   </main>
 
   <script src="app.js"></script>
 </body>
+
 </html>
