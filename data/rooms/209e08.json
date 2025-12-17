@@ -1,0 +1,15 @@
+{
+    "id": "209e08",
+    "users": [
+        "Invit",
+        "Invit\u00e9",
+        "Ibra"
+    ],
+    "votes": {
+        "Ibra": "13",
+        "Invit\u00e9": "13"
+    },
+    "revealed": true,
+    "story": "creer une session",
+    "password_hash": null
+}

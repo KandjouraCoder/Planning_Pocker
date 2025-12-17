@@ -1,0 +1,15 @@
+{
+    "id": "ded9b9",
+    "users": [
+        "Invit",
+        "Sadio",
+        "Invit\u00e9"
+    ],
+    "votes": {
+        "Sadio": "21",
+        "Invit\u00e9": "5"
+    },
+    "revealed": true,
+    "story": "Creer une session",
+    "password_hash": null
+}

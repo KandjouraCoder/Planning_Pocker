@@ -1,0 +1,15 @@
+{
+    "id": "9a8f83",
+    "users": [
+        "Invit",
+        "lancher",
+        "Invit\u00e9"
+    ],
+    "votes": {
+        "lancher": "3",
+        "Invit\u00e9": "3"
+    },
+    "revealed": true,
+    "story": "creer une session",
+    "password_hash": null
+}
